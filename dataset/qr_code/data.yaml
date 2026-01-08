@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['qr-code']
+
+roboflow:
+  workspace: qr-lmsul
+  project: qr-code-detection-jz2e3
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/qr-lmsul/qr-code-detection-jz2e3/dataset/2
