@@ -31,7 +31,7 @@ class ROICalcYolo(Node):
         device = 0 if gpu_available else 'cpu'
 
         # INIT yolo MODEL
-        self.detection_model = YOLO("/root/ros2_ws/src/roi_calculation_yolo/dataset/qr_code/runs/detect/train6/weights/best.pt", task = "detect")
+        self.detection_model = YOLO("/root/ptz_ws/src/roi_calculation_yolo/dataset/qr_code/runs/detect/train6/weights/best.pt", task = "detect")
         self.detection_model.to(device) # transfer on GPU device if available, else CPU
 
         qos = QoSProfile(
